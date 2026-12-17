@@ -17,3 +17,8 @@ Minimal reproduction for `@radix-ui/react-dialog` (`modal={false}`) unexpectedly
 ## Expected Behavior
 
 Restoring focus to the previously focused element when switching back to a browser tab should not trigger `onFocusOutside` / dismiss an open non-modal `DismissableLayer`.
+
+## Resolution
+
+- **Upstream Issue**: https://github.com/radix-ui/primitives/issues/4375
+- **Merged Fix**: https://github.com/radix-ui/primitives/pull/4376 (`@radix-ui/react-dismissable-layer`)
